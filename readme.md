@@ -1,77 +1,82 @@
-1. Pip install all the required packages
-- pip install -r requirements.txt
-2. Install the Playwright extensions
-- python -m playwright install
-3. Update the inputs.yaml file with your preferred criteria
-4. Run the script in a new terminal
-- python .\main.py
-5. 
+# 🚀 Job Search Script Scraper (Indian Version)
 
+[![Python](https://img.shields.io/badge/Python-3.8+-blue.svg)](https://www.python.org/)
+[![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![Status](https://img.shields.io/badge/Status-Active-brightgreen.svg)]()
 
-v_1.0.1 _ wellfound restricted 
+A powerful, interactive job scraper specifically customized for the **Indian job market** and **fresher job seekers (2025 passouts)**. Scrapes jobs from LinkedIn, Indeed, and Naukri with intelligent filtering for entry-level positions.
 
-Press CTRL + C anytime
+---
 
-Saves whatever jobs are already scraped
+## 📋 Table of Contents
 
-Doesn't lose your data
+- [📖 Overview](#-overview)
+- [✨ Key Features](#-key-features)
 
+---
 
+## HOW TO USE
 
+- [📖 Overview](#-overview)
+  ## 📖 Overview
 
+### Key Capabilities:
 
+- ✅ Scrapes 3 major job platforms (LinkedIn, Indeed, Naukri)
+- ✅ Filters for fresher-friendly roles automatically
+- ✅ Interactive tier-based and time-based search
+- ✅ Saves results as Excel files
+- ✅ Can be stopped anytime with CTRL+C (saves partial progress)
 
+## ✨ Key Features
 
+### 🌐 Multi-Platform Support
 
+| Platform     | Status     | Description                      |
+| ------------ | ---------- | -------------------------------- |
+| **LinkedIn** | ✅ Working | Professional networking platform |
+| **Indeed**   | ✅ Working | Global job board                 |
+| **Naukri**   | ✅ Working | India's #1 job portal            |
 
+### 🎯 Intelligent Filtering
 
+- **Tier-Based Search**: Choose from:
+  - **Tier 1** - Perfect Match (80-90% match)
+  - **Tier 2** - Strong Fit (Needs interview prep)
+  - **Tier 3** - Stretch (Expect tougher rounds)
+  - **All Tiers** - Everything combined
 
+### ⏰ Smart Time Filters
 
+Search jobs by recency:
 
+- Last 1 hour
+- Last 3 hours
+- Last 6 hours
+- Last 12 hours
+- Last 24 hours
+- Last 2 days
 
+### 🎓 Fresher-Friendly Filtering
 
+Automatically filters jobs with keywords:
 
+- fresher, intern, internship
+- entry level, graduate
+- 0-1 years, 1-2 years, 0-2 years
+- trainee, junior, associate
 
+### 📊 Interactive & User-Friendly
 
+- **Interactive Prompts**: Choose what to scrape before running
+- **Progress Bars**: See real-time progress for each platform and page
+- **CTRL+C Stop & Save**: Press anytime to save partial results
+- **Auto-Save**: Results saved as Excel files in `results/` folder
+- **Partial Results**: Files saved with `_PARTIAL` suffix when stopped early
 
-Roles key word
+### 🛡️ Anti-Detection Features
 
-Data Analytics
-1.	Data Analyst
-2.	Junior Data Analyst
-3.	Associate Data Analyst
-4.	Business Analyst
-5.	Product Analyst
-6.	Operations Analyst
-Growth Analyst
-Data Quality Analyst
-Quantitative Analyst (Junior)
-7.	Analytics Associate
-8.	Data Analytics Trainee
-Data Science
-19. Data Scientist
-20. Junior Data Scientist
-21. Associate Data Scientist
-22. Data Science Trainee
-23. Data Science Intern
-24. Applied Data Scientist (Junior) 
-
-Machine Learning / AI
-27. Machine Learning Engineer (Fresher)
-28. Junior Machine Learning Engineer
-29. Machine Learning Intern
-30. ML Trainee
-31. AI Engineer (Fresher)
-32. AI/ML Developer
-33. AI Trainee
-34. AI Research Assistant
-36. NLP Engineer (Fresher)
-37. GenAI Engineer (Fresher))
-40. Applied ML Intern
-Software / Backend (Hybrid)
-45. Software Engineer – Data (Fresher)
-Data Engineering
-46. Data Engineer Trainee
-47. Junior Data Engineer
-
-
+- **Stealth Mode**: Avoids detection and blocking
+- **Cloudflare Handling**: Automatic detection and retry
+- **Human-like Scrolling**: Mimics real user behavior
+- **Random Delays**: Natural timing between requests
