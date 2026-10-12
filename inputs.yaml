@@ -1,3 +1,225 @@
-- role: Marketing Manager
+# ============================================================
+# TIER 1 — PERFECT MATCH (80-90% match)
+# Apply aggressively to these roles
+# ============================================================
+tier1:
+  roles:
+    - "Data Analyst"
+    - "Junior Data Analyst"
+    - "Associate Data Analyst"
+    - "Business Analyst"
+    - "Analytics Associate"
+    - "Data Analytics Trainee"
+    - "Data Science Intern"
+    - "Machine Learning Intern"
+  
   locations:
-    - Washington, D.C.
+    - "Bengaluru"
+    - "Hyderabad"
+    - "Pune"
+    - "Delhi NCR"
+    - "Remote - India"
+
+# ============================================================
+# TIER 2 — STRONG FIT (Needs interview prep)
+# Apply, but prepare to bridge gaps
+# ============================================================
+tier2:
+  roles:
+    - "Product Analyst"
+    - "Operations Analyst"
+    - "Data Quality Analyst"
+    - "Data Scientist"
+    - "Junior Data Scientist"
+    - "Associate Data Scientist"
+    - "Data Science Trainee"
+    - "ML Trainee"
+    - "AI Trainee"
+    - "Applied ML Intern"
+    - "Software Engineer – Data (Fresher)"
+    - "Data Engineer Trainee"
+    - "Junior Data Engineer"
+  
+  locations:
+    - "Bengaluru"
+    - "Hyderabad"
+    - "Pune"
+    - "Delhi NCR"
+    - "Remote - India"
+
+# ============================================================
+# TIER 3 — STRETCH / LOWER PRIORITY
+# Apply selectively, expect tougher rounds
+# ============================================================
+tier3:
+  roles:
+    - "Growth Analyst"
+    - "Quantitative Analyst (Junior)"
+    - "Machine Learning Engineer (Fresher)"
+    - "Junior Machine Learning Engineer"
+    - "AI Engineer (Fresher)"
+    - "AI/ML Developer"
+    - "AI Research Assistant"
+    - "NLP Engineer (Fresher)"
+    - "GenAI Engineer (Fresher)"
+  
+  locations:
+    - "Bengaluru"
+    - "Hyderabad"
+    - "Delhi NCR"
+    - "Remote - India"
+
+# ============================================================
+# SEARCH CONFIGURATION
+# ============================================================
+config:
+  max_pages: 1                    # 1 page per platform per search
+  max_jobs_per_search: 15         # Limit to avoid duplicates
+  delay_between_requests: 5       # Seconds between each search
+  max_run_time_minutes: 30        # Stop after 30 minutes
+  platforms:
+    - "linkedin"
+    - "indeed"
+    - "naukri"                    # ← ADDED NAUKRI
+  experience_levels:
+    - "fresher"
+    - "intern"
+    - "internship"
+    - "entry level"
+    - "0-1 years"
+    - "1-2 years"
+    - "0-2 years"
+    - "graduate"
+    - "trainee"
+    - "junior"
+    - "associate"
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# Old approch slow method borring 
+
+
+
+
+
+
+
+
+# # ============================================================
+# # TIER 1 — PERFECT MATCH (80-90% match)
+# # Apply aggressively to these roles
+# # ============================================================
+# tier1:
+#   roles:
+#     - "Data Analyst"
+#     - "Junior Data Analyst"
+#     - "Associate Data Analyst"
+#     - "Business Analyst"
+#     - "Analytics Associate"
+#     - "Data Analytics Trainee"
+#     - "Data Science Intern"
+#     - "Machine Learning Intern"
+  
+#   locations:
+#     - "Bengaluru"        # Most jobs, very active
+#     - "Hyderabad"        # Strong tech scene
+#     - "Pune"             # Good for freshers
+#     - "Delhi NCR"        # Gurugram + Noida
+#     - "Remote - India"   # Work from home
+#     - "Remote - Global"  # International remote
+
+# # ============================================================
+# # TIER 2 — STRONG FIT (Needs interview prep)
+# # Apply, but prepare to bridge gaps
+# # ============================================================
+# tier2:
+#   roles:
+#     - "Product Analyst"
+#     - "Operations Analyst"
+#     - "Data Quality Analyst"
+#     - "Data Scientist"
+#     - "Junior Data Scientist"
+#     - "Associate Data Scientist"
+#     - "Data Science Trainee"
+#     - "ML Trainee"
+#     - "AI Trainee"
+#     - "Applied ML Intern"
+#     - "Software Engineer – Data (Fresher)"
+#     - "Data Engineer Trainee"
+#     - "Junior Data Engineer"
+  
+#   locations:
+#     - "Bengaluru"
+#     - "Hyderabad"
+#     - "Pune"
+#     - "Delhi NCR"
+#     - "Remote - India"
+#     - "Remote - Global"
+
+# # ============================================================
+# # TIER 3 — STRETCH / LOWER PRIORITY
+# # Apply selectively, expect tougher rounds
+# # ============================================================
+# tier3:
+#   roles:
+#     - "Growth Analyst"
+#     - "Quantitative Analyst (Junior)"
+#     - "Machine Learning Engineer (Fresher)"
+#     - "Junior Machine Learning Engineer"
+#     - "AI Engineer (Fresher)"
+#     - "AI/ML Developer"
+#     - "AI Research Assistant"
+#     - "NLP Engineer (Fresher)"
+#     - "GenAI Engineer (Fresher)"
+  
+#   locations:
+#     - "Bengaluru"
+#     - "Hyderabad"
+#     - "Delhi NCR"
+#     - "Remote - India"
+# # ============================================================
+# # SEARCH CONFIGURATION
+# # ============================================================
+# config:
+#   max_pages: 2                    # 2 pages per platform per search
+#   max_jobs_per_search: 20         # Limit to avoid duplicates
+#   delay_between_requests: 3       # Seconds between each search
+#   max_run_time_minutes: 55        # Stop after 55 minutes
+#   platforms:
+#     - "linkedin"
+#     - "indeed"
+#     - "naukri"                    # ← ADD THIS
+#   experience_levels:
+#     - "fresher"
+#     - "intern"
+#     - "internship"
+#     - "entry level"
+#     - "0-1 years"
+#     - "1-2 years"
+#     - "graduate"
+#     - "0-2 years"

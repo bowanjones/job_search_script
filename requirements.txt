@@ -4,3 +4,5 @@ pandas
 openpyxl
 requests 
 serpapi
+beautifulsoup4
+tqdm
